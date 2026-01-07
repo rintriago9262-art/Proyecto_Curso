@@ -1,0 +1,28 @@
+npm init -y
+npm install express pg body-parser cors
+node index.js
+
+GET http://localhost:3000/users
+
+POST http://localhost:3000/users
+
+
+{
+  "name": "Ana",
+  "email": "ana@example.com"
+}
+
+PUT http://localhost:3000/users/1
+
+DELETE http://localhost:3000/users/1
+
+
+npm install bcrypt
+
+
+frontend
+npm create vite@latest frontend
+cd frontend
+npm install
+npm install bootstrap
+
